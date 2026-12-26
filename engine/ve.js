@@ -131,3 +131,4 @@ function khung(x,P,t,V,o={}){
  B.filter(b=>b.lop!='sau'||che).forEach(b=>cum(x,b,t));if(!o.chi)P.chop.forEach(k=>chop(x,t-k.t));x.restore()}
 return{W,H,FPS,MAU,FONT,CANH,mauCua,khung,mayQuay,doanTai,hop,xep,xoa,kep,cum,chop}})();
 if(typeof module!='undefined')module.exports=VE;
+if(typeof window!='undefined')window.VE=VE;

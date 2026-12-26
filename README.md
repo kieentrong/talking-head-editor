@@ -4,9 +4,9 @@
 
 Claude Skill miễn phí, mã nguồn mở. Không cần biết code. Hướng dẫn có chữ mẫu chạy thật: [kien.io.vn/skills/talking-head](https://kien.io.vn/skills/talking-head) · [English](#english)
 
-<p align="center"><img src="docs/demo.gif" alt="Video mẫu 14 giây dựng bằng skill" width="270"></p>
-<p align="center"><img src="docs/khung.jpg" alt="Tám khung hình từ video mẫu: chữ sau đầu, cụm chữ chồng lớp, báo mục có số, thẻ ví dụ, so sánh, quay màn hình, chữ cong" width="100%"></p>
-<p align="center"><sub>Video mẫu dùng nhân vật vẽ và giọng máy.</sub></p>
+<p align="center"><img src="docs/demo.gif" alt="Video mẫu 19 giây dựng bằng skill" width="240"></p>
+<p align="center"><img src="docs/khung.jpg" alt="Tám khung hình từ video mẫu: cụm chữ chồng lớp, chữ sau đầu, so sánh, quay màn hình, viên nhãn" width="100%"></p>
+<p align="center"><sub>Clip mình quay bằng điện thoại, dựng bằng chính skill này. Kịch bản của nó: <a href="examples/kich_ban_mau.json">examples/kich_ban_mau.json</a></sub></p>
 
 ## Làm được gì
 
@@ -79,7 +79,7 @@ bash $T/th.sh ra_premiere "$W"             # Premiere
 - Máy bóc lời hay sai tên riêng và từ tiếng Anh. Claude sửa phần lớn, bạn vẫn nên đọc lại chữ trên hình.
 - Chữ `.mogrt` tự chèn cần MCP chạy được ExtendScript trong Premiere. Không có thì dùng `--chu lop`: chữ là lớp video trong suốt.
 - Xuất khoảng 3–4 giây cho mỗi giây video trên máy 2 nhân, không cần card đồ hoạ.
-- Bản 1.0.0 mới chạy thử trọn đường MP4 trên Linux bằng clip mẫu, với bộ bóc lời zipformer. Gặp lỗi trên Mac, với whisper hoặc khi mở timeline trong Premiere, mở [issue](../../issues) giúp mình.
+- Bản 1.0 mới chạy thử trọn đường MP4 trên Linux bằng clip thật quay iPhone, với bộ bóc lời zipformer. Gặp lỗi trên Mac, với whisper hoặc khi mở timeline trong Premiere, mở [issue](../../issues) giúp mình.
 
 ## Riêng tư
 

@@ -1,20 +1,19 @@
-{"ten":"Ba lỗi khiến video bị lướt qua","mau":"cam",
- "may":[{"tu_loi":0,"z0":1.24,"z1":1.02,"kieu":"lui"}],
+{"ten":"Dựng phim bằng AI, bạn phe nào","mau":"cam",
+ "may":[{"tu_loi":0,"z0":1.22,"z1":1.02,"y":60,"kieu":"lui"},{"tu_loi":11,"z0":1.0,"z1":1.05},{"tu_loi":15,"z0":1.16,"z1":1.1},{"tu_loi":40,"z0":1.18,"z1":1.06,"kieu":"lui"},{"tu_loi":61,"z0":1.0,"z1":1.07}],
  "chu":[
-  {"tu_loi":[0,3],"s":330,"lop":"sau","vao":"phong","y":440,"dong":[["3 lỗi","khoa",0]]},
-  {"tu_loi":[4,8],"y":1380,"dong":[["của bạn","dan",4],["bị lướt qua","khoa",6]],"mau":"trang"},
-  {"tu_loi":[17,24],"y":1330,"dong":[["ba giây đầu","dan",17],["nói lợi ích","khoa",21]]},
-  {"tu_loi":[32,38],"y":1560,"s":150,"vao":"roi","dong":[["chữ vào","dan",32],["đúng lúc","khoa",35],["bạn nói","dan",37]]},
-  {"tu_loi":[43,48],"y":1330,"mau":"trang","vao":"truot","dong":[["mặt người","dan",43],["đứng yên","khoa",45],["quá lâu","dan",47]]},
-  {"tu_loi":[49,52],"y":1330,"vao":"phong","dong":[["hãy","dan",49],["đổi cỡ cảnh","khoa",50]]},
-  {"tu_loi":[53,57],"y":1330,"mau":"trang","dong":[["bạn đang mắc","dan",53],["lỗi nào?","khoa",56]]},
-  {"tu_loi":[58,63],"loai":"cong","y":880,"r":400,"mau":"trang","dong":["bình luận cho mình biết nhé"]},
-  {"tu_loi":[58,63],"loai":"nhan","y":1420,"dong":["comment “lỗi”"]}
+  {"tu_loi":[0,10],"y":1360,"mau":"trang","dong":[["cộng đồng","dan",0],["dựng phim","khoa",2],["bằng AI","dan",4]]},
+  {"tu_loi":[11,14],"lop":"sau","vao":"phong","s":300,"y":250,"nen_sang":true,"dong":[["chia làm","dan",11],["2 phe","khoa",13]]},
+  {"tu_loi":[15,23],"y":1360,"s":210,"dong":[["một phe","dan",15],["làm luôn","khoa",20]]},
+  {"tu_loi":[29,34],"y":1500,"s":160,"dong":[["trình sửa video","dan",29],["trong Claude","khoa",32]]},
+  {"tu_loi":[35,39],"y":1360,"vao":"truot","dong":[["trong","dan",35],["AI agent luôn","khoa",36]]},
+  {"tu_loi":[40,46],"y":1360,"mau":"tim","s":205,"dong":[["còn một phe","dan",40],["chuyển hết","khoa",45]]},
+  {"tu_loi":[51,60],"y":1560,"mau":"tim","s":160,"vao":"roi","dong":[["về timeline","dan",51],["Premiere","khoa",54],["qua MCP","dan",59]]},
+  {"tu_loi":[61,66],"lop":"sau","vao":"phong","s":290,"y":240,"nen_sang":true,"mau":"tim","dong":[["vậy thì bạn","dan",61],["phe nào?","khoa",64]]},
+  {"tu_loi":[63,66],"loai":"nhan","y":1450,"x":305,"mau":"cam","dong":["làm trong Claude"]},
+  {"tu_loi":[64,66],"loai":"nhan","y":1450,"x":785,"mau":"tim","dong":["đẩy về Premiere"]}
  ],
  "canh":[
-  {"tu_loi":[9,16],"ten":"danhso","so":"01","nhan":"lỗi đầu tiên","chu":"mở đầu dài"},
-  {"tu_loi":[20,24],"ten":"the","f":"tram/timeline.mp4","y":330,"x":760,"w":500,"nhan":"ví dụ"},
-  {"tu_loi":[25,31],"ten":"sosanh","trai":{"chu":"chữ trễ","dong":["nói xong chữ mới ra","mắt và tai lệch nhau"]},"phai":{"chu":"đúng lúc","dong":["lệch tối đa 2 khung"]},"chon":1},
-  {"tu_loi":[32,38],"ten":"cuaso","f":"tram/timeline.mp4","nhan":"Timeline","phong":1.8,"diem":[0.7,0.4]}
+  {"tu_loi":[24,28],"ten":"sosanh","mau":"cam","trai":{"chu":"trong Claude","dong":["sửa ngay trên web","chữ sinh động hơn"]},"phai":{"chu":"Premiere","dong":["chỉnh tay được tiếp","hết lượt vẫn làm"]}},
+  {"tu_loi":[47,60],"ten":"cuaso","mau":"tim","f":"tram/timeline.mp4","nhan":"Timeline","phong":1.5,"diem":[0.35,0.35],"phong_luc":1.6}
  ],
- "chop":[9,25]}
+ "chop":[40,61]}

@@ -39,7 +39,8 @@ for k in a.thu_tu or list(N):
         if not P or bo[min(n-1,int(g*100))]:continue
         i=min(range(len(P)),key=lambda i:max(P[i][0]-g,g-P[i][1],0))
         if i+1<len(P) and g-P[i][1]>.15 and P[i+1][0]-g<.6:i+=1         # roi vao khoang lang thi la tu mo dau khuc sau
-        if max(P[i][0]-g,g-P[i][1],0)<.6:THUOC.setdefault(i,[]).append(w)
+        if g<P[i][0]-.6 or g>P[i][1]+.6:i=next((j for j,p in enumerate(P) if p[0]>g),i)   # may boc loi hay ghi tu dau cau roi som vao khoang lang dai
+        THUOC.setdefault(i,[]).append(w)
     for i,(u,v) in enumerate(P):
         lo=P[i-1][1] if i else 0;hi=P[i+1][0] if i+1<len(P) else n/100
         u2=max(u-a.dem,(lo+u)/2 if i else 0);v2=min(v+a.dem+.04,(v+hi)/2 if i+1<len(P) else hi)

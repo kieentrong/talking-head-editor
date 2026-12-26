@@ -60,7 +60,7 @@ const ngau=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)}
 function xep(B){
  const L=B.dong.map(l=>{const font=l.font||(l.c=='khoa'?(B.font||'serif'):'net'),s=l.c=='khoa'?B.s*(l.s||1):B.s*.34*(l.s||1);return{...l,font,s,w:rong(l.x,font,s)}});
  let bw=Math.max(...L.map(l=>l.w)),k=bw>950?950/bw:1;if(k<1){L.forEach(l=>{l.s*=k;l.w=rong(l.x,l.font,l.s)});bw=Math.max(...L.map(l=>l.w))}
- let y=0;L.forEach((l,i)=>{const p=L[i-1];if(p)y+=p.c!='khoa'?(l.c=='khoa'?l.s*(/^[^ ]*[đấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữựíìỉĩóòỏõéèẻẽáàảãúùủũýỳỷỹâêôăơư]/i.test(l.x)?.92:.8):l.s*1.02):(l.c=='khoa'?l.s*.80:p.s*.2+l.s*.9);l.y=y;const r=l.dx??(L.length==1?.5:l.c=='khoa'?.5:i==0?.1:.92);l.px=-bw/2+(bw-l.w)*r});
+ let y=0;L.forEach((l,i)=>{const p=L[i-1];if(p)y+=p.c!='khoa'?(l.c=='khoa'?l.s*(/^[^ ]*[đấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữựíìỉĩóòỏõéèẻẽáàảãúùủũýỳỷỹâêôăơư]/i.test(l.x)?1:.86):l.s*1.02):(l.c=='khoa'?l.s*.80:p.s*.2+l.s*.9);l.y=y;const r=l.dx??(L.length==1?.5:l.c=='khoa'?.5:i==0?.1:.92);l.px=-bw/2+(bw-l.w)*r});
  const top=L[0].y-L[0].s*.8,bot=y+L.at(-1).s*.25,off=(top+bot)/2;L.forEach(l=>l.y-=off);return{L,bw,h:bot-top}}
 function hop(B){if(B.loai=='nhan'){const s=B.s,w=rong(B.dong[0].x,'dam',s);return{w:w+s*1.3,h:s*1.75}}if(B.loai=='cong')return{w:B.r*2,h:B.r*1.1};const q=xep(B);return{w:q.bw,h:q.h}}
 function cum(x,B,t){

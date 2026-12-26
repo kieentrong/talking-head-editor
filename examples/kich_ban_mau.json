@@ -1,0 +1,20 @@
+{"ten":"Ba lỗi khiến video bị lướt qua","mau":"cam",
+ "may":[{"tu_loi":0,"z0":1.24,"z1":1.02,"kieu":"lui"}],
+ "chu":[
+  {"tu_loi":[0,3],"s":330,"lop":"sau","vao":"phong","y":440,"dong":[["3 lỗi","khoa",0]]},
+  {"tu_loi":[4,8],"y":1380,"dong":[["của bạn","dan",4],["bị lướt qua","khoa",6]],"mau":"trang"},
+  {"tu_loi":[17,24],"y":1330,"dong":[["ba giây đầu","dan",17],["nói lợi ích","khoa",21]]},
+  {"tu_loi":[32,38],"y":1560,"s":150,"vao":"roi","dong":[["chữ vào","dan",32],["đúng lúc","khoa",35],["bạn nói","dan",37]]},
+  {"tu_loi":[43,48],"y":1330,"mau":"trang","vao":"truot","dong":[["mặt người","dan",43],["đứng yên","khoa",45],["quá lâu","dan",47]]},
+  {"tu_loi":[49,52],"y":1330,"vao":"phong","dong":[["hãy","dan",49],["đổi cỡ cảnh","khoa",50]]},
+  {"tu_loi":[53,57],"y":1330,"mau":"trang","dong":[["bạn đang mắc","dan",53],["lỗi nào?","khoa",56]]},
+  {"tu_loi":[58,63],"loai":"cong","y":880,"r":400,"mau":"trang","dong":["bình luận cho mình biết nhé"]},
+  {"tu_loi":[58,63],"loai":"nhan","y":1420,"dong":["comment “lỗi”"]}
+ ],
+ "canh":[
+  {"tu_loi":[9,16],"ten":"danhso","so":"01","nhan":"lỗi đầu tiên","chu":"mở đầu dài"},
+  {"tu_loi":[20,24],"ten":"the","f":"tram/timeline.mp4","y":330,"x":760,"w":500,"nhan":"ví dụ"},
+  {"tu_loi":[25,31],"ten":"sosanh","trai":{"chu":"chữ trễ","dong":["nói xong chữ mới ra","mắt và tai lệch nhau"]},"phai":{"chu":"đúng lúc","dong":["lệch tối đa 2 khung"]},"chon":1},
+  {"tu_loi":[32,38],"ten":"cuaso","f":"tram/timeline.mp4","nhan":"Timeline","phong":1.8,"diem":[0.7,0.4]}
+ ],
+ "chop":[9,25]}

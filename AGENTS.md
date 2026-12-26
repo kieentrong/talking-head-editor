@@ -11,7 +11,7 @@ Hướng dẫn cho người và AI sửa repo này. `SKILL.md` là file dành ch
 - Thêm loại cảnh: `CANH` trong `engine/ve.js`, `CANH` trong `kiem_tra.py`, bảng trong `references/kich-ban.md`.
 - Font phải đủ dấu tiếng Việt. Font mới kèm giấy phép trong `assets/fonts/licenses`.
 - Không đưa clip, lời thoại hay đường dẫn máy cá nhân vào repo.
-- Phát hành: ghi `CHANGELOG.md`, đẩy tag `vX.Y.Z`, GitHub Actions tự đóng gói zip vào Releases.
+- Phát hành: thêm mục `## X.Y.Z` lên đầu `CHANGELOG.md` rồi đẩy `main`, GitHub Actions tự đóng gói zip vào Releases.
 - Trang giới thiệu ở repo kien.io.vn chép `engine/ve.js` để chạy chữ mẫu; đổi engine thì chép lại sang đó.
 
 ## Nhật ký

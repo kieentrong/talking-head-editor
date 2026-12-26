@@ -1,15 +1,21 @@
 name: release
+# Phien ban moi o dau CHANGELOG.md (## X.Y.Z ...) thi tu dong goi zip va tao ban phat hanh
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths: [CHANGELOG.md, .github/workflows/release.yml]
 permissions:
   contents: write
 jobs:
   zip:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: bash scripts/dong_goi.sh
-      - run: gh release create "$GITHUB_REF_NAME" dist/talking-head-editor.zip --title "$GITHUB_REF_NAME" --notes-file CHANGELOG.md
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - run: |
+          V="v$(grep -m1 -oE '^## [0-9.]+' CHANGELOG.md | cut -c4-)"
+          gh release view "$V" >/dev/null 2>&1 && { echo "$V da co"; exit 0; }
+          bash scripts/dong_goi.sh
+          awk '/^## /{n++} n==1' CHANGELOG.md > ghi_chu.md
+          gh release create "$V" dist/talking-head-editor.zip --target "$GITHUB_SHA" --title "$V" --notes-file ghi_chu.md
